@@ -4,7 +4,7 @@ Um pequeno projeto usando o microcontrolador Esp32 para começar a entender a re
 
 ## Montagem do Circuito
 
-![Imagem ilustrativa para ajudar a como montar seu circuito](assets/Circuito.png)
+![Imagem ilustrativa para ajudar a como montar seu circuito](assets/circuito.png)
 
 Pode-se usar qualquer pino disponível na placa; caso escolha um diferente, faça a alteração no código.
 
